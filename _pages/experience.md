@@ -100,6 +100,6 @@ nav_order: 3
 <div class="card-body" markdown="1">
 ### [Cloud Solutions × SonoSync](/experience/cloud-solutions/)
 <div class="meta">Samsung R&D Institute Bangladesh · March 2024 – February 2025</div>
-<p class="summary">Real-time ultrasound streaming and remote machine control, built by replacing an ffmpeg dependency with a custom double-buffered pipeline.</p>
+<p class="summary">Real-time ultrasound streaming and remote machine control, with a custom double-buffered pipeline replacing ffmpeg, and a TPM-based fix for a device-identity cloning flaw.</p>
 </div>
 </div>

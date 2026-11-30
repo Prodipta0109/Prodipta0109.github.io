@@ -67,11 +67,20 @@ The scope went beyond viewing. We integrated the machine's engines into the clou
 
 ## What I did
 
+- Found and fixed a **device-identity cloning flaw**: cloned Windows images let unregistered devices inherit a registered device's Microsoft Entra ID identity. I bound keys and login tokens to each device's **Trusted Platform Module (TPM)** and restricted access to managed devices; the fix ships in the released product
 - Served as the **streaming technology specialist** on the team, responsible for publishing the generated ultrasound stream to the web in real time
 - Built a custom application that removed the project's dependency on ffmpeg for reading and displaying the stream
 - Implemented **double buffering** using **DirectShow** and **Media Foundation** to control the frame pipeline directly
 - Worked on the cloud integration that allows remote control of ultrasound machine components and features
 - Contributed to the real-time transport layer connecting the machine to remote clients
+
+## The identity-cloning problem
+
+<div class="callout" markdown="1">
+The system checked that a device's identity was valid, but never that it belonged to the device presenting it. Because devices were set up from cloned Windows images, an unregistered device could inherit a registered device's Microsoft Entra ID identity.
+</div>
+
+Binding keys and login tokens to each device's TPM closed this gap: tokens copied to another device were rejected in testing. Virtual TPMs can still be cloned through VM snapshots, so I am exploring signed counters that each device advances with every connection, which could expose a copied identity when two devices report conflicting counts.
 
 ## The ffmpeg problem
 
@@ -86,7 +95,7 @@ Replacing it meant building an application that reads and renders the stream dir
 <table class="skills-table">
   <tr>
     <th>Technical</th>
-    <td>Windows application development, computer networking, real-time transport protocols, C++, C#, Python, JavaScript, machine learning, Docker, cloud solutions using AWS and Azure, FFmpeg, MediaMTX, WebRTC, libdatachannel, named pipes</td>
+    <td>Windows application development, computer networking, real-time transport protocols, C++, C#, Python, JavaScript, machine learning, Docker, cloud solutions using AWS and Azure, Microsoft Entra ID, Trusted Platform Module (TPM), FFmpeg, MediaMTX, WebRTC, libdatachannel, named pipes</td>
   </tr>
   <tr>
     <th>Soft</th>
