@@ -87,7 +87,7 @@ h2:has(+ .publications) {
 ## <span class="wave">👋</span> Hello there, I'm Prodipta!
 - 💼 I'm a Senior Software Engineer at [*Samsung R&D Institute Bangladesh*](https://research.samsung.com/srbd), currently leading **UI architecture design** and **real-time rendering** for medical ultrasound at [*Samsung Medison*](https://samsungmedison.com/).
 - 🎓 I hold a **B.Sc.(Hons.) in Computer Science & Engineering** from *University of Dhaka*, graduating in 2023.
-- 🔬 My fundamental research interests lie in the security and privacy aspects of AI systems and LLMs. 
-- 🤖 I am also interested in the human-centric aspects of such systems as I want to work on secure and usable AI systems for users.
+- 🔬 My research lies at the intersection of computer security and AI, with a focus on decision-making under uncertainty. I study how adversaries compromise AI-based systems such as LLMs, how to defend them, and how AI can strengthen the security of computing systems.
+- 🤖 I am also interested in the human side of security, building AI systems that are both secure and usable for the people who rely on them.
 </div>
 </div>
