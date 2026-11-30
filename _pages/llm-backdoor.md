@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/llm-backdoor/
 title: Backdoor Attacks in Large Language Model Reasoning
-description: Investigating a novel backdoor attack targeting the reasoning process of large language models.
+description: Investigating gradual backdoor attacks that corrupt the reasoning process of large language models.
 nav: false
 ---
 
@@ -122,7 +122,7 @@ nav: false
 <div class="res-section" markdown="1">
 ## Overview
 
-Investigating how the reasoning process of large language models can be compromised. The work combines chain-of-thought analysis with trigger-injection techniques to identify where reasoning chains are vulnerable and how corrupted intermediate steps propagate to final answers.
+Investigating whether a backdoor can corrupt a large language model's chain-of-thought reasoning gradually as more trigger phrases appear, rather than all at once. The work shows that correct final answers can hide flawed reasoning, which answer-only evaluation misses.
 </div>
 
 <div class="res-section" markdown="1">
@@ -133,17 +133,17 @@ Investigating how the reasoning process of large language models can be compromi
 <div class="approach-card" markdown="1">
 <span class="step-num">1</span>
 
-**Attack design**
+**Poisoned data**
 
-Proposed a novel backdoor attack targeting the reasoning process of large language models.
+Built poisoned training datasets in which responses degrade from correct reasoning to a wrong answer through intermediate stages.
 </div>
 
 <div class="approach-card" markdown="1">
 <span class="step-num">2</span>
 
-**Training pipeline**
+**Training & ablations**
 
-Designed the training process used to produce the corrupted model.
+Fine-tuned three model families and tested trigger variations, stage removal and unseen tasks.
 </div>
 
 <div class="approach-card" markdown="1">
@@ -151,7 +151,7 @@ Designed the training process used to produce the corrupted model.
 
 **Evaluation**
 
-Performed intensive evaluation against prior work, and tested the robustness of the proposed attack against state-of-the-art defenses.
+Scored reasoning and answers separately; each stage behaved as intended in 76–99% of outputs on average, with at least 91% clean accuracy. Reproduced Chain-of-Scrutiny as a defense baseline.
 </div>
 
 <div class="approach-card" markdown="1">
@@ -168,7 +168,7 @@ Helped organize the paper's structure and contributed to writing.
 <div class="res-section" markdown="1">
 ## Status
 
-One paper is in preparation.
+Released as an arXiv preprint ([arXiv:2610.12644](https://arxiv.org/abs/2610.12644)). Currently evaluating whether the full stage sequence survives existing defenses.
 </div>
 
 <div class="res-section" markdown="1">

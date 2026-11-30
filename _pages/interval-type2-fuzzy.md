@@ -94,7 +94,7 @@ nav: false
 </style>
 
 <div class="res-hero" markdown="1">
-**University of Dhaka** · Supervisor: Dr. Shaily Kabir (LUCID Lab (Lab for Uncertainty in Data and Decision Making), University of Nottingham) · *March 2023 – January 2024*
+**University of Dhaka** · Supervisor: Dr. Shaily Kabir (LUCID Lab, University of Nottingham) · Co-supervisor: [Dr. Mosarrat Jahan](https://scholar.google.com/citations?user=cgoZCmcAAAAJ&hl=en) (University of Dhaka) · *March 2023 – March 2025*
 <div class="res-status-badge">Published — FUZZ-IEEE 2024</div>
 </div>
 
@@ -138,7 +138,7 @@ Performed a detailed comparison of ICA against the Interval Approach (IA), Enhan
 
 **Efficiency gains**
 
-Reduced extra pre-processing time compared to prior methods, improving overall computational cost.
+Reduced execution time by 14–22% in movie recommendation experiments and lowered prediction error in most cases across engineering and movie recommendation datasets.
 </div>
 
 </div>
@@ -149,6 +149,8 @@ Reduced extra pre-processing time compared to prior methods, improving overall c
 
 - First-author paper: [*"An Interval Creation Approach to Construct Interval Type-2 Fuzzy Sets"*](https://ieeexplore.ieee.org/abstract/document/10611950), published at the **2024 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)**, part of the 2024 IEEE World Congress on Computational Intelligence (WCCI)
 - Presented in the session *"Virtual: Foundations of Fuzzy Systems"* at FUZZ-IEEE 2024, on June 30, 2024 — [presentation slides](https://drive.google.com/file/d/1vnvHRHiK-qmQXUqii1j24nrIifNj393S/view)
+
+- First-authored white paper: [*"Towards Improved Movie Recommendations via Handling of Input Uncertainty"*](https://drive.google.com/file/d/1gVou_6Jl2GJs22_fJwWsLZfpqdwi6Eyg/view?usp=sharing), showing that non-singleton fuzzy logic systems improve recommendation accuracy on noisy ratings data ([project details](/research/fuzzy-sensitivity/))
 
 See [publications](/publications/) for full citation details.
 </div>

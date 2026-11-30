@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /research/fl-sl-security/
-title: Security Analysis of Federated Learning and Split Learning
-description: Transferability of attacks and defenses between federated learning and split learning.
+title: Security of Collaborative and Self-Adapting Learning Systems
+description: Attack and defense transferability between federated and split learning, and backdoor attacks on self-adapting language models.
 nav: false
 ---
 
@@ -94,18 +94,22 @@ nav: false
 </style>
 
 <div class="res-hero" markdown="1">
-**University of Maryland - Baltimore County, USA** · Supervisor: Dr. Md Tariqul Islam · *January 2026 – Present*
-<div class="res-status-badge">In Preparation — IEEE S&P 2027</div>
+**Independent Research Group** · Co-led with [Ahmed Adnan](https://scholar.google.com/citations?user=bZzBXsYAAAAJ&hl=en) (Graduate Research Assistant, Pennsylvania State University) · *April 2026 – Present*
+<div class="res-status-badge">SoK in Preparation</div>
 </div>
 
 <div class="res-section" markdown="1">
 ## Overview
 
-Federated learning and split learning both train models without centralizing raw data, but they distribute computation differently — federated learning keeps the full model on every client, while split learning cuts the network and shares intermediate activations instead. Attacks and defenses have largely been developed within each paradigm separately, and it is not established which results carry across. This work asks where the architectural difference invalidates the assumptions an attack or a defense depends on.
+An independent research group studying the security of learning systems that train collaboratively or update themselves during use. The group includes three undergraduate researchers whom I mentor, and currently runs two projects.
 </div>
 
 <div class="res-section" markdown="1">
-## Approach
+## SoK: Attacks and Defenses across Federated and Split Learning
+
+Federated learning and split learning both train models without centralizing raw data, but they distribute computation differently. Federated learning keeps the full model on every client, while split learning cuts the network and shares intermediate activations instead. Attacks and defenses have largely been developed within each paradigm separately, and it is not established which results carry across.
+
+Our analysis of 57 attacks and 54 defenses from 162 papers suggests that direct reuse is rare, and that shared benchmarks can mislead because the same metric can measure different forms of leakage in each setting.
 
 <div class="approach-grid" markdown="1">
 
@@ -120,9 +124,9 @@ Catalog attack patterns and defense mechanisms across both paradigms, identifyin
 <div class="approach-card" markdown="1">
 <span class="step-num">2</span>
 
-**Test generalizability**
+**Compare evaluation practices**
 
-Evaluate model inversion, membership inference, and gradient leakage against differential privacy and secure aggregation in both settings, measuring where effectiveness holds and where it collapses.
+Examine whether shared datasets, models and metrics lead to the same security conclusions in both settings.
 </div>
 
 <div class="approach-card" markdown="1">
@@ -130,16 +134,24 @@ Evaluate model inversion, membership inference, and gradient leakage against dif
 
 **Establish transferability criteria**
 
-Define the theoretical grounds and evaluation metrics for when a result in one paradigm should be expected to hold in the other.
+Define when a mechanism transfers directly, when it needs reformulation, and when it fails.
 </div>
 
 </div>
+
+[Read the draft](https://drive.google.com/file/d/1GJTwWHh8xqPLu7N_QHZUAr9mgzB9s3rU/view?usp=sharing)
+</div>
+
+<div class="res-section" markdown="1">
+## Backdoor Attacks on Self-Adapting Language Models
+
+Self-adapting language models retrain themselves on data they generate during use. We proposed a backdoor attack in which a hidden trigger makes these updates accelerate catastrophic forgetting, and we are designing the experiments and a defense against it.
 </div>
 
 <div class="res-section" markdown="1">
 ## Status
 
-A **Systematization of Knowledge (SoK)** paper is in preparation, targeting the IEEE Symposium on Security and Privacy (Oakland) 2027.
+A **Systematization of Knowledge (SoK)** paper is in preparation. The self-adapting language model project is in the experiment design stage.
 </div>
 
 <div class="res-section" markdown="1">
@@ -148,6 +160,7 @@ A **Systematization of Knowledge (SoK)** paper is in preparation, targeting the 
 <div class="tools-pills" markdown="1">
 <span class="tool-pill">Python</span>
 <span class="tool-pill">PyTorch</span>
+<span class="tool-pill">Hugging Face Transformers</span>
 <span class="tool-pill">FedAvg</span>
 <span class="tool-pill">FedProx</span>
 <span class="tool-pill soft">Differential Privacy</span>
