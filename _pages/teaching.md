@@ -32,10 +32,10 @@ nav_order: 6
 </style>
 
 <div class="teach-item" markdown="1">
-### Self-Adapting LLM Vulnerability Study Group
+### Independent Research Group: Self-Adapting LLM Security
 <div class="meta">With <a href="https://scholar.google.com/citations?user=bZzBXsYAAAAJ&hl=en">Ahmed Adnan</a> (Graduate Research Assistant, Pennsylvania State University) and 3 students from <a href="https://fse.ewubd.edu/computer-science-engineering">East West University</a>, Dhaka, Bangladesh · Late August 2026 – Present</div>
 
-We study:
+I co-lead this group and mentor three undergraduate researchers. We study:
 
 - The internal architecture of self-adapting large language models
 - The applicability of reinforcement learning in self-adaptation
@@ -43,7 +43,7 @@ We study:
 - How to design attacks that expose loopholes when integrating these models into real-world applications or systems
 - How to make them more secure while keeping them efficient for real-world deployment, without sacrificing performance
 
-Our base paper: [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943)
+Our base paper: [Self-Adapting Language Models](https://arxiv.org/abs/2506.10943). See the [research project](/research/fl-sl-security/) for our current work.
 </div>
 
 <div class="teach-item" markdown="1">
@@ -64,5 +64,5 @@ View post: [Facebook](https://www.facebook.com/photo/?fbid=122172421364726983&se
 - Mentored over **100 students** across SSC, HSC, O Level and A Level curricula
 - Taught core topics in **physics, chemistry and mathematics**, focusing on conceptual understanding rather than rote learning
 - Began mentoring in my first undergraduate year and continued throughout my degree
-- Most of the students I mentored went on to enrol in prestigious engineering and general universities in Bangladesh
+- Most of the students I mentored went on to enroll in prestigious engineering and general universities in Bangladesh
 </div>
