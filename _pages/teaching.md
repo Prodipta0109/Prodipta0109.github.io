@@ -33,7 +33,7 @@ nav_order: 6
 
 <div class="teach-item" markdown="1">
 ### Independent Research Group: Self-Adapting LLM Security
-<div class="meta">With <a href="https://scholar.google.com/citations?user=bZzBXsYAAAAJ&hl=en">Ahmed Adnan</a> (Graduate Research Assistant, Pennsylvania State University) and 3 students from <a href="https://fse.ewubd.edu/computer-science-engineering">East West University</a>, Dhaka, Bangladesh · Late August 2026 – Present</div>
+<div class="meta">With <a href="https://scholar.google.com/citations?user=bZzBXsYAAAAJ&hl=en">Ahmed Adnan</a> (Graduate Research Assistant, Pennsylvania State University) and 3 students from <a href="https://fse.ewubd.edu/computer-science-engineering">East West University</a>, Dhaka, Bangladesh · April 2026 – Present</div>
 
 I co-lead this group and mentor three undergraduate researchers. We study:
 
@@ -61,7 +61,7 @@ View post: [Facebook](https://www.facebook.com/photo/?fbid=122172421364726983&se
 ### Academic Mentor — Physics, Chemistry & Mathematics
 <div class="meta">SSC, HSC, O Level and A Level students · January 2019 – January 2024</div>
 
-- Mentored over **100 students** across SSC, HSC, O Level and A Level curricula
+- Mentored over **50 students** across SSC, HSC, O Level and A Level curricula
 - Taught core topics in **physics, chemistry and mathematics**, focusing on conceptual understanding rather than rote learning
 - Began mentoring in my first undergraduate year and continued throughout my degree
 - Most of the students I mentored went on to enroll in prestigious engineering and general universities in Bangladesh
